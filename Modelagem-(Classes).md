@@ -1,6 +1,6 @@
- O sistema será desenvolvido inicialmente com o intuito de atender o cliente zero, no entanto precisamos pensar que a ideia é expandir depois.
+O sistema será desenvolvido inicialmente com o intuito de atender o cliente zero, no entanto precisamos pensar que a ideia é expandir depois.
 
-     Por este motivo precisamos atribuir o **id_clinic** em todas as tabelas. Por questão da dificuldade técnica de ficar gerenciando chaves compostas optei por não utiliza-las, no entanto, precisamos garantir que nossas queries tenham este tratamento em todas as consultas, sem exceção, ou correremos o risco de cruzar dados de clientes.
+Por este motivo precisamos atribuir o **id_clinic** em todas as tabelas. Por questão da dificuldade técnica de ficar gerenciando chaves compostas optei por não utiliza-las, no entanto, precisamos garantir que nossas queries tenham este tratamento em todas as consultas, sem exceção, ou correremos o risco de cruzar dados de clientes.
 
 **Clinic**
 Long id
