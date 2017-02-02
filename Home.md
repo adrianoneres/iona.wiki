@@ -6,7 +6,7 @@ Iona é uma aplicação voltada pra o gerenciamento de consultórios médicos e 
 
 Para os médicos, dentistas e seus secretários/recepcionistas. Inicialmente os clientes não terão acesso ao sistema.
 
-Que recursos precisamos ter no Iona?
+##Que recursos precisamos ter no Iona?
 
 Cadastro de profissionais, cadastro de clientes, agenda, painel de controle.
 
