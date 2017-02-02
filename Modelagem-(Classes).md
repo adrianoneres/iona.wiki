@@ -3,8 +3,8 @@ O sistema será desenvolvido inicialmente com o intuito de atender o cliente zer
 Por este motivo precisamos atribuir o **id_clinic** em todas as tabelas. Por questão da dificuldade técnica de ficar gerenciando chaves compostas optei por não utiliza-las, no entanto, precisamos garantir que nossas queries tenham este tratamento em todas as consultas, sem exceção, ou correremos o risco de cruzar dados de clientes.
 
 * **Clinic**
-* Long id
-* String name
+  * Long id
+  * String name
 
 **Role** _serão regras padrão, o usuário não poderá alterar isso, será pré-definido. Inicialmente poderíamos ter somente "Profissional de saúde" e "Atendente/Recepcionista"_
 Long id
