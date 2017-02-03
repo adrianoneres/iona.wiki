@@ -8,7 +8,7 @@ A configuração será realizada em 3 etapas:
 2. Referenciar o driver no arquivo de configuração do Wildfly;
 3. Definir os dados de conexão no arquivo de configuração do Wildfly.
 
-#1. Adicionar o driver de conexão e sua respectiva conexão aos módulos do Wildfly;
+##1. Adicionar o driver de conexão e sua respectiva conexão aos módulos do Wildfly;
 
 1.1. Primeiramente faça o download do driver de conexão do Banco de Dados a ser utilizado. Neste exemplo foi utilizado o mysql-connector-java-5.1.40-bin.jar;
 
@@ -36,7 +36,7 @@ A configuração será realizada em 3 etapas:
 
 **Obs.**: É importante reforçar que, caso o Banco de Dados não seja MySQL deve-se atentar para o caminho de diretórios a ser criado nesta configuração. Cada driver deve ser configurado com o caminho correspondente ao seu fornecedor.
 
-#2. Referenciar o driver no arquivo de configuração do Wildfly;
+##2. Referenciar o driver no arquivo de configuração do Wildfly;
 
 Localize as tags **drivers** e insira o código a seguir entre elas:
 
@@ -46,7 +46,7 @@ Localize as tags **drivers** e insira o código a seguir entre elas:
 </driver>
 ```
 
-#3. Definir os dados de conexão no arquivo de configuração do Wildfly.
+##3. Definir os dados de conexão no arquivo de configuração do Wildfly.
 
 Neste caso foi utilizado o arquivo **standalone-full.xml** pois precisaremos de recursos que, na versão padrão(standalone.xml), não estão disponíveis - perceba que neste caso o arquivo standalone-full.xml deverá ser o arquivo referenciado na IDE de desenvolvimento ao adicionar este servidor na aba **Servers**. 
 
